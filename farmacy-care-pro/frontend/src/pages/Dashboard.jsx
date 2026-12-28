@@ -43,7 +43,7 @@ export default function Dashboard() {
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-3xl font-bold">Good morning, {user.name.split(' ')[0]} 👋</h2>
+        <h2 className="text-3xl font-bold text-blue-600">Good morning, {user.name.split(' ')[0]} 👋</h2>
         <p className="text-slate-500 mt-1">
           {isCashier ? 'Here is your sales overview.' : "Here is today's pharmacy overview."}
         </p>
