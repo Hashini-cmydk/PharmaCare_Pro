@@ -43,7 +43,7 @@ function App() {
         <Route path="/sales" element={<RolePage allowed={['OWNER', 'CASHIER']}><Sales /></RolePage>} />
         <Route path="/reports" element={<RolePage allowed={['OWNER', 'CASHIER']}><Reports /></RolePage>} />
         <Route path="/users" element={<RolePage allowed={['OWNER']}><Users /></RolePage>} />
-        <Route path="/availability" element={<RolePage allowed={['OWNER']}><Availability /></RolePage>} />
+        <Route path="/availability" element={<RolePage allowed={['OWNER', 'BRANCH']}><Availability /></RolePage>} />
         <Route path="/branches" element={<RolePage allowed={['OWNER']}><Branches /></RolePage>} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />

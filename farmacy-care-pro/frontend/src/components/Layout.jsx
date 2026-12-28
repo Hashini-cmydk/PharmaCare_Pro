@@ -27,6 +27,7 @@ const links = [
 ];
 const branchLinks = [
   ['/inventory', 'My Branch Inventory', Pill],
+  ['/availability', 'Find Medicine', Search],
 ];
 const cashierLinks = [
   ['/', 'Dashboard', LayoutDashboard],

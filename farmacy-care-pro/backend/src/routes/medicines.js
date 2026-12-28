@@ -24,7 +24,7 @@ r.get('/', roles('OWNER', 'CASHIER', 'BRANCH'), async (req, res) => {
 });
 
 // Search a medicine and see which pharmacies (main + sub-branches) currently have it in stock.
-r.get('/availability', roles('OWNER'), async (req, res) => {
+r.get('/availability', roles('OWNER', 'BRANCH'), async (req, res) => {
   const q = req.query.q?.trim();
   if (!q) return res.json([]);
   const rx = { $regex: escapeRegex(q), $options: 'i' };
