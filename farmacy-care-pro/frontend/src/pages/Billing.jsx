@@ -83,7 +83,7 @@ export default function Billing() {
   return (
     <div className="space-y-5">
       <div>
-        <h2 className="text-3xl font-bold">POS Billing</h2>
+        <h2 className="text-3xl font-bold text-blue-600">POS Billing</h2>
         <p className="text-slate-500">Fast customer billing with automatic stock deduction.</p>
       </div>
       <div className="grid xl:grid-cols-3 gap-5">
