@@ -39,7 +39,7 @@ export default function Reports() {
     <div className="space-y-6">
       <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
         <div>
-          <h2 className="text-3xl font-bold text-red-600">Reports</h2>
+          <h2 className="text-3xl font-bold text-blue-600">Reports</h2>
           <p className="text-slate-500">
             Review pharmacy activity, stock levels, and audit history.
           </p>
